@@ -1,6 +1,19 @@
 {
   "version": 2,
-  "groups": {},
+  "groups": {
+    "share": {
+      "name": "Share",
+      "order": 10
+    }
+  },
   "bundles": {},
-  "assets": {}
+  "assets": {
+    "assets/share/favicon.png": {
+      "path": "/manus-storage/game/sha256/c3d670d3038f4ab45c8e9d3d739b8c885523805cc96d0dcaac79e0f08a6576dd.png",
+      "sha256": "sha256:c3d670d3038f4ab45c8e9d3d739b8c885523805cc96d0dcaac79e0f08a6576dd",
+      "size": 233,
+      "assetType": "image",
+      "groupId": "share"
+    }
+  }
 }
