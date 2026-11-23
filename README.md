@@ -11,6 +11,13 @@ pnpm build    # typecheck + production build + JS/font budgets + total-size repo
 pnpm test     # unit tests (rules, save, i18n, level)
 pnpm smoke    # after build: headless browser playthrough + screenshots in shots/
 ```
+## 🌐 English
+
+**Blockhaven: Wildcraft (a.k.a. Sky Cores)** - an original 3D voxel sandbox built with **three.js + Rapier**: walk a small floating island, gather blocks, and weave the wilderness into a place of your own.
+
+- Physics-driven 3D sandbox written from scratch on three.js and Rapier
+- Original game design docs included (plan / TODO, in Japanese)
+- 3D model assets are being bundled for an upcoming playable release - watch this repo
 
 ## Layout
 
